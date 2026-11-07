@@ -1,0 +1,8 @@
+id,gost,tip_sobe,datum_od,datum_do,broj_gostiju
+R001,Marko Marković,double,2026-07-01,2026-07-05,2
+R002,Ana Anić,single,2026-07-10,2026-07-12,1
+R003,Petar Petrović,suite,2026-08-01,2026-08-08,3
+R004,Jelena Jovanović,double,2026-08-15,2026-08-14,2
+R005,Ivan Ivanović,penthouse,2026-09-01,2026-09-03,2
+R006,Milica Milić,single,2026-09-10,2026-09-11,0
+R007,Nikola Nikolić,double,2026-13-01,2026-13-03,2
