@@ -1,0 +1,32 @@
+[project]
+name = "rezervacije-api"
+version = "0.3.0"
+description = "Mini projekat 3: testiran i obezbijeđen FastAPI servis za obračun rezervacija"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = [".venv"]
+
+[tool.ruff.lint]
+# E/W/F: pycodestyle i pyflakes, I: sortiranje importa, B: bugbear, UP: moderna sintaksa,
+# S: bezbjednosna pravila (bandit), SIM: pojednostavljenja
+select = ["E", "W", "F", "I", "B", "UP", "S", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+# S101: assert je standardni način provjere u pytest testovima
+"tests/**" = ["S101"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["rezervacije_api"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+plugins = ["pydantic.mypy"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
