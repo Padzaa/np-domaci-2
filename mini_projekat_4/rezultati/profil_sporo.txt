@@ -1,0 +1,22 @@
+timeit obradi_sporo (200k redova, najbolje od 3): 3.271 s
+
+         12110506 function calls (12110503 primitive calls) in 8.203 seconds
+
+   Ordered by: internal time
+   List reduced from 91 to 12 due to restriction <12>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+   400000    2.595    0.000    4.818    0.000 /usr/lib/python3.12/_strptime.py:293(_strptime)
+        1    2.233    2.233    8.203    8.203 /home/codeus/PycharmProjects/NaprednoP/mini_projekat_4/src/obrada/sporo.py:21(obradi_sporo)
+  3310140    0.673    0.000    0.673    0.000 {method 'get' of 'dict' objects}
+   400000    0.372    0.000    5.190    0.000 /usr/lib/python3.12/_strptime.py:551(_strptime_datetime)
+   400000    0.270    0.000    0.421    0.000 /usr/lib/python3.12/locale.py:381(normalize)
+   400000    0.221    0.000    5.411    0.000 {built-in method strptime}
+   400000    0.216    0.000    0.216    0.000 {method 'match' of 're.Pattern' objects}
+   400000    0.190    0.000    0.898    0.000 /usr/lib/python3.12/locale.py:582(getlocale)
+   400000    0.173    0.000    0.173    0.000 {method 'groupdict' of 're.Match' objects}
+   400000    0.150    0.000    0.571    0.000 /usr/lib/python3.12/locale.py:464(_parse_localename)
+   800000    0.148    0.000    0.148    0.000 {method 'toordinal' of 'datetime.date' objects}
+   400000    0.137    0.000    0.137    0.000 {built-in method _locale.setlocale}
+
+

@@ -1,0 +1,7 @@
+konfiguracija,radnika,vrijeme_s,ubrzanje
+bez Dask-a (1 proces),1,17.9,1.0
+"Dask, 1 radnika",1,19.74,0.91
+"Dask, 2 radnika",2,11.64,1.54
+"Dask, 4 radnika",4,7.79,2.3
+"Dask, 8 radnika",8,7.31,2.45
+"Dask, 8 niti (threads)",8,19.98,0.9
