@@ -1,0 +1,3 @@
+# Zavisnosti okvira (verzije fiksirane radi ponovljivosti)
+scikit-learn==1.10.0
+numpy==2.5.5
